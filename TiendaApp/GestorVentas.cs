@@ -67,6 +67,6 @@ public class GestorVentas
         ImprimirCabecera();
         decimal total = CalcularTotal(precio, cantidad);
         Console.WriteLine("Total a pagar: " + total + " EUR");
-        Console.WriteLine("Gracias por su visita.");
+        Console.WriteLine("Gracias por su visita..");
     }
 }
